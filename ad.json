@@ -1,0 +1,16 @@
+{
+  "ads": [
+    {
+      "ad_name": "Example Ad",
+      "image_url": "https://example.com/ad-image.jpg",
+      "open_url": "https://example.com",
+      "expiry_date": "2027-01-31"
+    },
+    {
+      "ad_name": "Example Ad 2",
+      "image_url": "https://example.com/ad-image-2.jpg",
+      "open_url": "https://example.com/page",
+      "expiry_date": "2027-02-28"
+    }
+  ]
+}
