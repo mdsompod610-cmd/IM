@@ -1,0 +1,20 @@
+{
+  "slider_1": {
+    "slider_name": "Welcome Banner",
+    "image_url": "https://example.com/slider-1.jpg",
+    "open_url": "https://example.com",
+    "expiry_date": "2027-01-31"
+  },
+  "slider_2": {
+    "slider_name": "New Update",
+    "image_url": "https://example.com/slider-2.jpg",
+    "open_url": "https://example.com/update",
+    "expiry_date": "2027-02-28"
+  },
+  "slider_3": {
+    "slider_name": "Special Offer",
+    "image_url": "https://example.com/slider-3.jpg",
+    "open_url": "https://example.com/offer",
+    "expiry_date": "2027-03-31"
+  }
+}
