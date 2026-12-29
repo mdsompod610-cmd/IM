@@ -1,16 +1,20 @@
-{
-  "ads": [
-    {
-      "ad_name": "Example Ad",
-      "image_url": "https://example.com/ad-image.jpg",
-      "open_url": "https://example.com",
-      "expiry_date": "2027-01-31"
-    },
-    {
-      "ad_name": "Example Ad 2",
-      "image_url": "https://example.com/ad-image-2.jpg",
-      "open_url": "https://example.com/page",
-      "expiry_date": "2027-02-28"
-    }
-  ]
-}
+[
+  {
+    "ad_name": "Ad 1",
+    "image_url": "https://example.com/ad-1.jpg",
+    "open_browser": false,
+    "open_url": "https://example.com"
+  },
+  {
+    "ad_name": "Ad 2",
+    "image_url": "https://example.com/ad-2.jpg",
+    "open_browser": false,
+    "open_url": "https://example.com"
+  },
+  {
+    "ad_name": "Ad 3",
+    "image_url": "https://example.com/ad-3.jpg",
+    "open_browser": true,
+    "open_url": "https://example.com"
+  }
+]
