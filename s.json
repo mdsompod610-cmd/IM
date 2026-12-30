@@ -1,17 +1,12 @@
 [
   {
-    "image_url": "https://example.com/slider-1.jpg",
-    "open_browser": false,
-    "slider_url": "https://example.com"
-  },
-  {
-    "image_url": "https://example.com/slider-2.jpg",
-    "open_browser": false,
-    "slider_url": "https://example.com"
-  },
-  {
-    "image_url": "https://example.com/slider-3.jpg",
+    "image_url": "https://res.cloudinary.com/dz1ygnxa1/image/upload/f_auto/q_auto/file_00000000e59891fa8823da3983b2cb62_pvznma.png",
     "open_browser": true,
-    "slider_url": "https://example.com"
+    "slider_url": "https://t.me/IM_E_SPORTS"
+  },
+  {
+    "image_url": "https://res.cloudinary.com/dz1ygnxa1/image/upload/f_auto/q_auto/file_000000002e989211815424d13d6816d6_fjlu9g.png",
+    "open_browser": true,
+    "slider_url": "https://www.youtube.com/@IM_E-SPORTS"
   }
 ]
